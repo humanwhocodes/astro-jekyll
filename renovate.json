@@ -1,0 +1,6 @@
+{
+  "extends": [
+    "config:recommended",
+    "github>humanwhocodes/.github:renovate-automerge"
+  ]
+}
